@@ -4,6 +4,7 @@ export type ProjectCategory =
   | 'Artificial Intelligence'
   | 'Machine Learning'
   | 'Data Science'
+  | 'Data Analytics'
   | 'Python Development'
   | 'Enterprise Applications';
 
@@ -37,10 +38,11 @@ export type SkillCategory =
   | 'Frontend Development'
   | 'Backend Development'
   | 'Databases'
-  | 'Artificial Intelligence & Machine Learning'
-  | 'Salesforce'
+  | 'AI and Machine Learning'
   | 'Data Analytics'
-  | 'DevOps & Development Tools';
+  | 'Salesforce Administration'
+  | 'Tools and Platforms'
+  | 'Soft Skills';
 
 export interface SkillItem {
   name: string;
@@ -60,6 +62,7 @@ export interface ExperienceItem {
   status: 'Completed' | 'Ongoing' | 'Upcoming';
   responsibilities: string[];
   technologies: string[];
+  discrepancyNote?: string;
 }
 
 export interface EducationItem {
@@ -69,7 +72,49 @@ export interface EducationItem {
   location: string;
   period: string;
   status: string;
+  score?: string;
   highlights: string[];
+}
+
+export type CertificateCategory =
+  | 'Cloud Computing'
+  | 'Artificial Intelligence / Machine Learning'
+  | 'Data Science'
+  | 'Data Analytics'
+  | 'Internship'
+  | 'Web & Software Engineering'
+  | 'Workshops';
+
+export interface Certificate {
+  id: string;
+  title: string;
+  issuer: string;
+  date: string;
+  period?: string;
+  credentialCode?: string;
+  category: CertificateCategory;
+  fileUrl: string;
+  previewUrl: string;
+  fileType: 'pdf' | 'image';
+  verified: boolean;
+  skills: string[];
+  description: string;
+}
+
+export interface GitHubRepository {
+  id: number;
+  name: string;
+  fullName: string;
+  description: string | null;
+  htmlUrl: string;
+  homepage: string | null;
+  language: string | null;
+  topics: string[];
+  stars: number;
+  forks: number;
+  updatedAt: string;
+  isFork: boolean;
+  isArchived: boolean;
 }
 
 export interface CertificationItem {

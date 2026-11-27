@@ -46,15 +46,22 @@ export const EducationPage: React.FC = () => {
                   key={edu.id}
                   className="p-6 sm:p-8 rounded-2xl bg-surface border border-surface-border hover:border-primary/40 transition-all shadow-subtle-card hud-bracket"
                 >
-                  <div className="flex items-center justify-between gap-2 mb-3">
+                  <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                     <div className="flex items-center gap-1.5 text-xs font-mono font-semibold text-primary uppercase">
                       <Calendar className="w-3.5 h-3.5" />
                       <span>{edu.period}</span>
                     </div>
 
-                    <span className="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-surface-elevated text-emerald-400 border border-emerald-500/30">
-                      {edu.status}
-                    </span>
+                    <div className="flex items-center gap-2">
+                      {edu.score && (
+                        <span className="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-primary/10 text-primary border border-primary/30 font-semibold">
+                          {edu.score}
+                        </span>
+                      )}
+                      <span className="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-surface-elevated text-emerald-400 border border-emerald-500/30">
+                        {edu.status}
+                      </span>
+                    </div>
                   </div>
 
                   <h3 className="text-xl sm:text-2xl font-heading font-bold text-text-primary">
@@ -145,10 +152,18 @@ export const EducationPage: React.FC = () => {
         </div>
 
         {/* Bottom CTA */}
-        <div className="mt-16 text-center">
+        <div className="mt-16 flex flex-wrap items-center justify-center gap-4">
+          <Button
+            to="/certificates"
+            variant="primary"
+            size="md"
+            rightIcon={<ArrowUpRight className="w-4 h-4" />}
+          >
+            Inspect 13 High-Res Certificates
+          </Button>
           <Button
             to="/contact"
-            variant="primary"
+            variant="secondary"
             size="md"
             rightIcon={<ArrowUpRight className="w-4 h-4" />}
           >

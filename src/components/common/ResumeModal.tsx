@@ -28,10 +28,10 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
             </div>
             <div>
               <h3 className="font-heading font-bold text-base text-text-primary">
-                Curriculum Vitae
+                Curriculum Vitae Summary
               </h3>
               <p className="font-mono text-[10px] text-text-muted">
-                REEGAN GLADIS P • SDE / AI-ML
+                REEGAN GLADIS P • AI/ML • FULL STACK • SALESFORCE
               </p>
             </div>
           </div>
@@ -47,30 +47,31 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
 
         {/* Content */}
         <div className="py-6 space-y-4 text-xs text-text-secondary leading-relaxed">
-          <div className="p-3.5 rounded-xl bg-surface-elevated border border-surface-border font-mono text-[11px]">
+          <div className="p-3.5 rounded-xl bg-surface-elevated border border-surface-border font-mono text-[11px] space-y-1">
             <div className="text-primary font-bold mb-1">// CANDIDATE PROFILE SUMMARY</div>
             <div>Name: Reegan Gladis P</div>
-            <div>Role: Software Development Engineer / AI-ML Practitioner</div>
+            <div>Focus: AI/ML Engineer • Full Stack Developer • Salesforce Admin</div>
+            <div>Contact: reegangladis@gmail.com • +91 8073385708</div>
             <div>Location: Bengaluru, India</div>
-            <div>Education: MCA (JAIN University) • BCA (St. Francis College)</div>
+            <div>Education: MCA (JAIN University) • BCA 8.77 CGPA (St. Francis)</div>
           </div>
 
           <p>
-            The official PDF resume contains documented details on enterprise architecture with FastAPI, full-stack React systems, local LLM agents (Leo AI), and industry roles at ExcelR Edtech, Prinston Smart Engineers, and Anudip Foundation.
+            Official resume editions (AI/ML Engineer, Software Developer, and Salesforce Administrator) document enterprise AI RAG copilots (Learnova LMS, VertexERP AI), medical CNN diagnosis, and operations roles at ExcelR Edtech, Prinston Smart Engineers, and Anudip Foundation.
           </p>
 
           <div className="space-y-1.5">
             <div className="flex items-center gap-2 text-text-primary font-medium">
-              <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
-              <span>Full-Stack Development (React, TypeScript, FastAPI, PostgreSQL)</span>
+              <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+              <span>AI/ML & Python (LangChain, RAG, FAISS, TensorFlow, OpenCV, Scikit-learn)</span>
             </div>
             <div className="flex items-center gap-2 text-text-primary font-medium">
-              <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
-              <span>Artificial Intelligence & RAG Orchestration (LangChain, Ollama)</span>
+              <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+              <span>Full-Stack Development (React.js, TypeScript, FastAPI, PostgreSQL, Redis, Docker)</span>
             </div>
             <div className="flex items-center gap-2 text-text-primary font-medium">
-              <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
-              <span>Salesforce CRM Operations & Automation (ExcelR Edtech)</span>
+              <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+              <span>Salesforce Administration & Automation (CRM, Flow, Dashboards, Data Loader, n8n)</span>
             </div>
           </div>
         </div>
@@ -78,7 +79,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
         {/* Footer Actions */}
         <div className="pt-4 border-t border-surface-border flex flex-col sm:flex-row items-center gap-3">
           <Button
-            href="mailto:reegangladis.p@gmail.com?subject=Resume%20Request%20-%20Reegan%20Gladis%20P&body=Hello%20Reegan,%0D%0A%0D%0AI%20would%20like%20to%20request%20your%20complete%20official%20resume%20for%20an%20engineering%20opportunity.%0D%0A%0D%0ABest%20regards,"
+            href="mailto:reegangladis@gmail.com?subject=Resume%20Request%20-%20Reegan%20Gladis%20P&body=Hello%20Reegan,%0D%0A%0D%0AI%20would%20like%20to%20request%20your%20complete%20official%20resume%20for%20an%20engineering%20opportunity.%0D%0A%0D%0ABest%20regards,"
             variant="primary"
             size="md"
             leftIcon={<Mail className="w-4 h-4" />}

@@ -6,34 +6,38 @@
 [![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.4-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![License](https://img.shields.io/badge/License-MIT-slate?style=for-the-badge)](LICENSE)
 
-A high-performance, dark-futuristic 3D personal portfolio designed and engineered for **Reegan Gladis P** — Software Development Engineer, Full Stack Developer, and AI/ML Engineer based in Bengaluru, India.
+A high-performance, dark-futuristic 3D personal portfolio designed and engineered for **Reegan Gladis P** — **AI/ML Engineer**, **Full Stack Developer**, and **Salesforce Administrator** based in Bengaluru, India.
 
 ---
 
 ## ⚡ Overview & Design Philosophy
 
-Inspired by modern creative developer platforms, high-end SaaS dashboards, and cybernetic HUD aesthetics, this portfolio rejects generic template conventions in favor of:
-- **Procedural 3D Neural Sphere**: Built with Three.js, React Three Fiber, and Drei, featuring golden-spiral node lattices, orbital ring vectors, reactive mouse parallax, and dynamic lighting.
-- **Editorial Typography**: Pairing **Space Grotesk** (headings), **Inter** (interface copy), and **JetBrains Mono** (technical indicators).
-- **Dark Futuristic Color Space**: Deep midnight background (`#07090E`), cybernetic surface elevated layers (`#0D111A`, `#151B28`), electric cyan accents (`#00F0FF`), and ultraviolet secondary accents (`#8B5CF6`).
-- **Zero Subpage 3D Overhead**: Code-split via dynamic `React.lazy()` chunking, isolating Three.js vendor binaries exclusively to the homepage hero.
+Inspired by modern creative developer platforms, SaaS interfaces, and cybernetic HUD aesthetics:
+- **Interactive 3D Neural Sphere**: Built with Three.js, React Three Fiber, and Drei, featuring golden-spiral node lattices, `OrbitControls` drag rotation, clamped cursor tilt parallax, hover pulse lighting, and WebGL/reduced-motion fallbacks.
+- **Editorial Typography**: Pairing **Space Grotesk** (headings), **Inter** (interface copy), and **JetBrains Mono** (technical metadata).
+- **Dark Futuristic Color Space**: Deep midnight canvas (`#07090E`), cybernetic surface layers (`#0D111A`, `#151B28`), electric cyan (`#00F0FF`), and violet (`#8B5CF6`).
+- **Isolated 3D Performance**: Dynamic `React.lazy()` route splitting ensures Three.js (`three-vendor.js`) loads exclusively on the homepage hero.
 
 ---
 
 ## 🚀 Key Features
 
-- **Procedural 3D Cyber Hero**: Interactive WebGL neural sphere with Fibonacci distribution, orbital rings, ambient dust particles, and fallback SVG badges for low-power or reduced-motion environments.
-- **Granular Project Case Studies**: Dedicated architectural deep dives for 5 verified projects:
-  1. **VertexERP AI** (Enterprise ERP assistant with FastAPI microservices and Redis queue)
-  2. **ExcelR Track360** (Salesforce CRM operations engine with SOQL optimization and Flow automation)
-  3. **Learnova AI** (FastAPI, React 18, PostgreSQL, Redis, and RAG retrieval architecture)
-  4. **Leo AI** (Voice AI assistant powered by Web Speech API and LLM orchestrator)
-  5. **AI Healthcare Diagnosis** (Clinical decision support system with Scikit-learn disease classification)
-- **Interactive Technology Explorer (`/skills`)**: 8 searchable technical domains with cross-project navigation pills.
-- **Verified Career & Education Timelines**: Detailed career track covering ongoing engineering at ExcelR EdTech, Prinston Smart Engineers, and Anudip Foundation, alongside MCA studies at JAIN University and BCA at St. Francis College.
-- **HUD Transmission Portal (`/contact`)**: Zod-validated input schema with React Hook Form, honeypot spam protection, 1-click email copy with visual feedback, and direct email client dispatch.
-- **Curriculum Vitae Modal**: Accessible dialog displaying verified candidate summary with direct PDF request dispatch.
-- **SEO & Social Graph Optimization**: Automated OpenGraph, Twitter Cards, `robots.txt`, dynamic XML sitemaps, and Schema.org `Person` & `WebSite` JSON-LD microdata.
+- **All 10 Public GitHub Projects & Case Studies (`/projects`)**:
+  1. **Learnova AI (LMS)** *(FastAPI, React 18, PostgreSQL, Redis, RAG/LangChain/FAISS Copilot — Live on Vercel)*
+  2. **VertexERP AI** *(10+ Enterprise Modules, 80+ APIs, PostgreSQL RLS, Docker/CI/CD — Live on Vercel)*
+  3. **ExcelR Track360** *(69,000+ Learner Records, 15-Business-Day SLA Tracking & QR Certificates)*
+  4. **AI Healthcare Diagnosis System (MediAI Suite)** *(TensorFlow CNN, 7 Pathologies, Grad-CAM XAI, Dual LLM Voice Doctor)*
+  5. **Leo AI** *(Desktop AI Companion, Always-On Wake Word, Live WMI Telemetry, Document AI)*
+  6. **Cybersecurity Threat Detection & BI** *(Scikit-learn `RandomForestClassifier` + Power BI Dashboard)*
+  7. **Second-Hand Car Price Prediction** *(72-Cell EDA + Scikit-learn Regression Pipeline)*
+  8. **Blinkit Sales Analysis Dashboard** *(Microsoft Excel Sales KPI Dashboard & Report)*
+  9. **Car Price Market Analysis Dashboard** *(Microsoft Excel Resale Market Intelligence Dashboard)*
+  10. **3D Neural Developer Portfolio** *(React 18, TypeScript, Three.js, GSAP)*
+  *Plus live public GitHub REST API integration syncing newly pushed repositories automatically.*
+- **High-Resolution Certificate Archive (`/certificates`)**: Gallery of **13 authentic verified certificates** (EY & Microsoft, Simplilearn SkillUp, AI FOR TECHIES, Prinston Smart Engineers, Imarticus Learning, Anudip Foundation, Cloud Institution AWS, OfficeMaster Power BI, Mevi Technologies, St. Francis College/CampusTech, Infosys Springboard) with high-DPI image previews, zoomable lightbox (`100%–225%`), keyboard navigation, and original PDF/image downloads.
+- **Interactive Technology Explorer (`/skills`)**: 9 technical domains (`AI and Machine Learning`, `Programming Languages`, `Frontend Development`, `Backend Development`, `Databases`, `Data Analytics`, `Salesforce Administration`, `Tools and Platforms` including `n8n` & `Docker`, and `Soft Skills`).
+- **Dual-Channel Contact Portal (`/contact`)**: Zod + React Hook Form validation routing messages simultaneously to **Email** (`reegangladis@gmail.com`) and **WhatsApp** (`+91 8073385708`).
+- **Verified Experience & Education**: Career track across ExcelR Edtech, Prinston Smart Engineers, and Anudip Foundation alongside MCA (JAIN University), BCA (8.77 CGPA), and 2nd PUC (86%).
 
 ---
 
@@ -47,117 +51,50 @@ Inspired by modern creative developer platforms, high-end SaaS dashboards, and c
 | **Styling & Design System** | Tailwind CSS 3.4, PostCSS, Lucide React, clsx, tailwind-merge |
 | **Form & State Management** | React Hook Form 7.53, Zod 3.23, `@hookform/resolvers` |
 | **Routing & Architecture** | React Router DOM 6.26 (SPA mode with custom `ScrollToTop`) |
-| **Quality & Bundling** | ESLint 9.11, TypeScript-ESLint, Rollup Manual Chunk Splitting |
-| **Hosting & CDN** | Vercel Serverless Edge Network with custom HTTP caching and security headers |
-
----
-
-## 🏛️ Architecture & Code Splitting
-
-```
-reegan-portfolio/
-├── public/                 # Static assets, favicon, robots.txt, sitemap.xml
-├── src/
-│   ├── components/
-│   │   ├── canvas/         # 3D CyberSphere & HeroCanvas (Three.js/R3F)
-│   │   └── common/         # Navbar, Footer, PageHeader, Button, SEO, Modals
-│   ├── data/               # Strongly-typed project, skill, experience data
-│   ├── pages/              # Lazy-loaded route views (Home, About, Projects, etc.)
-│   ├── App.tsx             # Route declarations, Suspense boundaries, Error Boundary
-│   ├── main.tsx            # Application entry point
-│   └── index.css           # Design tokens, custom HUD brackets, Tailwind directives
-├── vercel.json             # SPA rewrites, immutable asset caching, security headers
-└── vite.config.ts          # Manual chunking configuration
-```
-
-### Chunk Separation Strategy
-```
-three-vendor.js  (816 KB)  --> Lazy-loaded exclusively on Homepage Hero
-react-vendor.js  (163 KB)  --> React, ReactDOM, React Router
-gsap-vendor.js   (71 KB)   --> GSAP Core, ScrollTrigger
-ui-vendor.js     (17 KB)   --> Lucide React, clsx, styling utilities
-Route chunks     (1-16 KB) --> Ultra-fast subpage navigation
-```
+| **Hosting & CDN** | Vercel Serverless Edge Network with SPA rewrites & security headers |
 
 ---
 
 ## 💻 Getting Started
 
-### Prerequisites
-- **Node.js**: v18.0.0 or higher (v20+ recommended)
-- **npm** or **pnpm**
+```bash
+git clone https://github.com/reegangladis/Reegan-Portfolio.git
+cd Reegan-Portfolio
+npm install
+npm run dev
+```
 
-### Installation
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/reegangladis/reegan-portfolio.git
-   cd reegan-portfolio
-   ```
-
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-
-3. Launch the development server:
-   ```bash
-   npm run dev
-   ```
-   Open `http://localhost:5173` in your browser.
+Open `http://localhost:5173` in your browser.
 
 ---
 
 ## 🔨 Available Scripts
 
-- `npm run dev` — Starts the local development server with Vite Hot Module Replacement (HMR).
-- `npm run build` — Runs TypeScript type-checking (`tsc`) and compiles optimized production assets to `dist/`.
-- `npm run preview` — Boots a local HTTP server to preview the production build.
-- `npm run lint` — Runs ESLint across all TypeScript and React source files.
+- `npm run dev` — Starts the local development server with Vite HMR.
+- `npm run build` — Runs `tsc && vite build` to emit production assets in `dist/`.
+- `npm run preview` — Previews the production build locally.
+- `npm run lint` — Runs ESLint across all TypeScript and React files.
 
 ---
 
-## 🚢 Deployment
+## 🚢 Deployment (Vercel)
 
-### Deploying to Vercel
-
-The project is pre-configured for instant zero-configuration deployment to Vercel via [vercel.json](vercel.json).
-
-#### Option A: Vercel CLI
-```bash
-npm install -g vercel
-vercel
-```
-
-#### Option B: GitHub Integration
-1. Push this repository to GitHub.
-2. Import the repository into your Vercel Dashboard.
-3. Configure the project settings:
-   - **Framework Preset**: `Vite`
-   - **Build Command**: `npm run build`
-   - **Output Directory**: `dist`
-   - **Install Command**: `npm install`
-4. Click **Deploy**.
-
----
-
-## 📸 Screenshots & Visual Walkthrough
-
-> *(Place screenshots of the 3D Hero, Projects Gallery, and Interactive Skills Explorer here upon production deployment)*
-
-| Desktop 3D Hero | Mobile Navigation |
-| :---: | :---: |
-| *(Hero Canvas with Neural Sphere)* | *(Slide-out HUD drawer)* |
+Configured cleanly via [vercel.json](vercel.json) with SPA fallback rewrites, asset caching, and HTTP security headers:
+- **Framework Preset**: `Vite`
+- **Build Command**: `npm run build`
+- **Output Directory**: `dist`
+- **Install Command**: `npm install`
 
 ---
 
 ## 👤 Author & Contact
 
 **Reegan Gladis P**  
-Software Development Engineer & AI/ML Engineer  
+AI/ML Engineer • Full Stack Developer • Salesforce Administrator  
 Bengaluru, Karnataka, India  
 
-- **Email**: [reegangladis.p@gmail.com](mailto:reegangladis.p@gmail.com)  
+- **Email**: [reegangladis@gmail.com](mailto:reegangladis@gmail.com)  
+- **WhatsApp / Phone**: [+91 8073385708](https://wa.me/918073385708)  
 - **GitHub**: [github.com/reegangladis](https://github.com/reegangladis)  
 - **LinkedIn**: [linkedin.com/in/reegangladis](https://linkedin.com/in/reegangladis)  
 

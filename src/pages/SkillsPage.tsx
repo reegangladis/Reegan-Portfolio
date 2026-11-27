@@ -18,6 +18,7 @@ import {
   BarChart3,
   Wrench,
   Globe,
+  Users,
 } from 'lucide-react';
 import clsx from 'clsx';
 
@@ -27,10 +28,11 @@ const CATEGORY_ICONS: Record<SkillCategory, React.ReactNode> = {
   'Frontend Development': <Globe className="w-4 h-4 text-secondary" />,
   'Backend Development': <Terminal className="w-4 h-4 text-primary" />,
   'Databases': <Database className="w-4 h-4 text-secondary" />,
-  'Artificial Intelligence & Machine Learning': <Cpu className="w-4 h-4 text-primary" />,
-  'Salesforce': <Workflow className="w-4 h-4 text-secondary" />,
-  'Data Analytics': <BarChart3 className="w-4 h-4 text-primary" />,
-  'DevOps & Development Tools': <Wrench className="w-4 h-4 text-secondary" />,
+  'AI and Machine Learning': <Cpu className="w-4 h-4 text-primary" />,
+  'Data Analytics': <BarChart3 className="w-4 h-4 text-secondary" />,
+  'Salesforce Administration': <Workflow className="w-4 h-4 text-primary" />,
+  'Tools and Platforms': <Wrench className="w-4 h-4 text-secondary" />,
+  'Soft Skills': <Users className="w-4 h-4 text-primary" />,
 };
 
 // Project slug mapping helper

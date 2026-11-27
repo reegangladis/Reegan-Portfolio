@@ -11,6 +11,7 @@ import {
   ArrowUpRight,
   ShieldCheck,
   Building,
+  AlertTriangle,
 } from 'lucide-react';
 import clsx from 'clsx';
 
@@ -124,6 +125,14 @@ export const ExperiencePage: React.FC = () => {
                         </div>
                       ))}
                     </div>
+
+                    {/* Transparent Date Verification Notice if applicable */}
+                    {exp.discrepancyNote && (
+                      <div className="mb-5 p-3 rounded-lg bg-amber-500/10 border border-amber-500/30 flex items-start gap-2 text-[11px] font-mono text-amber-300 leading-relaxed">
+                        <AlertTriangle className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
+                        <span>{exp.discrepancyNote}</span>
+                      </div>
+                    )}
 
                     {/* Technologies */}
                     <div className="pt-4 border-t border-surface-border/60">

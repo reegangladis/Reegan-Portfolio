@@ -39,16 +39,16 @@ export const AboutPage: React.FC = () => {
   return (
     <div ref={containerRef}>
       <SEO
-        title="About Reegan Gladis P — Software Development & AI/ML Engineer"
-        description="Detailed background of Reegan Gladis P: Software Development Engineer, Full Stack Developer, AI/ML practitioner, and Salesforce Administrator based in Bengaluru, India."
+        title="About Reegan Gladis P — AI/ML Engineer & Full Stack Developer"
+        description="Background of Reegan Gladis P: AI/ML Engineer, Full Stack Developer, and Salesforce Administrator based in Bengaluru, India."
       />
 
       <SectionWrapper spacing="lg" withGlow withGrid className="pt-28 md:pt-36">
         <PageHeader
           tag="// 01 BIOGRAPHY & PHILOSOPHY"
           title="Architecting Systems with"
-          titleHighlight="Rigor & Intelligence"
-          subtitle="Software Development Engineer and AI/ML practitioner combining academic computer science foundations with hands-on enterprise software implementation."
+          titleHighlight="Intelligence & Scale"
+          subtitle="AI/ML Engineer, Full Stack Developer, and Salesforce Administrator combining computer science foundations with production software implementation."
         />
 
         {/* Narrative & Profile Grid */}
@@ -61,7 +61,7 @@ export const AboutPage: React.FC = () => {
                 <span>Executive Introduction</span>
               </h2>
               <p className="text-text-primary text-base sm:text-lg font-medium mb-4 leading-relaxed">
-                I am a Software Development Engineer, Full Stack Developer, and AI/ML Engineer based in Bengaluru, India. I specialize in designing high-throughput backend services in FastAPI, responsive strictly typed frontends in React and TypeScript, and contextual AI/ML integration.
+                I am an AI/ML Engineer, Full Stack Developer, and Salesforce Administrator based in Bengaluru, India. I specialize in contextual RAG copilots, deep learning vision models, async FastAPI microservices, strictly typed React frontends, and enterprise CRM automation.
               </p>
               <p className="mb-4">
                 Currently pursuing my Master of Computer Applications (MCA) at JAIN University, Bengaluru, I bridge deep theoretical computer science with production-grade engineering principles. My work centers on creating decoupled microservices, eliminating operational bottlenecks through intelligent automation, and building maintainable software architectures.
@@ -79,34 +79,34 @@ export const AboutPage: React.FC = () => {
               </h3>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                {/* Pillar 1 */}
-                <div className="p-5 rounded-xl bg-surface border border-surface-border hover:border-primary/40 transition-colors">
+                {/* Pillar 1: AI/ML */}
+                <div className="p-5 rounded-xl bg-surface border border-surface-border hover:border-primary/40 interactive-card transition-colors">
                   <div className="flex items-center gap-2.5 mb-2.5">
-                    <Code2 className="w-5 h-5 text-primary" />
-                    <h4 className="font-heading font-bold text-sm text-text-primary">
-                      Full-Stack & Backend Systems
-                    </h4>
-                  </div>
-                  <p className="text-xs text-text-secondary leading-relaxed">
-                    Engineering performant asynchronous RESTful APIs using FastAPI and Python, normalized relational databases with PostgreSQL and SQLAlchemy, in-memory caching with Redis, and typed React 18 single-page applications.
-                  </p>
-                </div>
-
-                {/* Pillar 2 */}
-                <div className="p-5 rounded-xl bg-surface border border-surface-border hover:border-secondary/40 transition-colors">
-                  <div className="flex items-center gap-2.5 mb-2.5">
-                    <Cpu className="w-5 h-5 text-secondary" />
+                    <Cpu className="w-5 h-5 text-primary" />
                     <h4 className="font-heading font-bold text-sm text-text-primary">
                       AI, RAG & Machine Learning
                     </h4>
                   </div>
                   <p className="text-xs text-text-secondary leading-relaxed">
-                    Building contextual Retrieval-Augmented Generation (RAG) pipelines using LangChain and vector embeddings, offline local LLM orchestration via Ollama, and predictive ML classification with Scikit-learn.
+                    Building contextual Retrieval-Augmented Generation (RAG) copilots with LangChain & FAISS, CNN deep learning medical classifiers with TensorFlow/OpenCV, offline LLM orchestration via Ollama, and Scikit-learn pipelines.
+                  </p>
+                </div>
+
+                {/* Pillar 2: Full Stack */}
+                <div className="p-5 rounded-xl bg-surface border border-surface-border hover:border-secondary/40 interactive-card transition-colors">
+                  <div className="flex items-center gap-2.5 mb-2.5">
+                    <Code2 className="w-5 h-5 text-secondary" />
+                    <h4 className="font-heading font-bold text-sm text-text-primary">
+                      Full-Stack & Backend Systems
+                    </h4>
+                  </div>
+                  <p className="text-xs text-text-secondary leading-relaxed">
+                    Engineering performant asynchronous RESTful APIs using FastAPI and Python, normalized relational databases with PostgreSQL and SQLAlchemy/Alembic, Redis caching, and typed React 18 applications.
                   </p>
                 </div>
 
                 {/* Pillar 3 */}
-                <div className="p-5 rounded-xl bg-surface border border-surface-border hover:border-primary/40 transition-colors">
+                <div className="p-5 rounded-xl bg-surface border border-surface-border hover:border-primary/40 interactive-card transition-colors">
                   <div className="flex items-center gap-2.5 mb-2.5">
                     <Workflow className="w-5 h-5 text-primary" />
                     <h4 className="font-heading font-bold text-sm text-text-primary">
@@ -157,11 +157,15 @@ export const AboutPage: React.FC = () => {
                 </li>
                 <li className="flex justify-between border-b border-surface-border pb-2.5">
                   <span className="text-text-muted">UNDERGRAD:</span>
-                  <span className="text-text-primary">BCA (St. Francis)</span>
+                  <span className="text-text-primary">BCA • 8.77 CGPA</span>
                 </li>
                 <li className="flex justify-between border-b border-surface-border pb-2.5">
                   <span className="text-text-muted">FOCUS:</span>
-                  <span className="text-secondary font-medium">SDE / Full Stack / AI</span>
+                  <span className="text-secondary font-medium">AI/ML • Full Stack • CRM</span>
+                </li>
+                <li className="flex justify-between border-b border-surface-border pb-2.5">
+                  <span className="text-text-muted">LANGUAGES:</span>
+                  <span className="text-text-primary text-right">English, Hindi, Kannada, Tamil</span>
                 </li>
                 <li className="flex justify-between pt-1">
                   <span className="text-text-muted">STATUS:</span>

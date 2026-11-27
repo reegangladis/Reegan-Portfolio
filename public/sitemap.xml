@@ -16,6 +16,11 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
+    <loc>https://reegangladis.dev/projects/learnova-ai</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://reegangladis.dev/projects/vertexerp-ai</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
@@ -26,7 +31,7 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://reegangladis.dev/projects/learnova-ai</loc>
+    <loc>https://reegangladis.dev/projects/ai-healthcare-diagnosis</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
@@ -36,8 +41,28 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://reegangladis.dev/projects/ai-healthcare-diagnosis</loc>
-    <priority>0.8</priority>
+    <loc>https://reegangladis.dev/projects/cybersecurity-threat-detection</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://reegangladis.dev/projects/second-hand-car-price-prediction</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://reegangladis.dev/projects/blinkit-sales-analysis-dashboard</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://reegangladis.dev/projects/car-price-analysis-dashboard</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://reegangladis.dev/projects/reegan-portfolio-3d</loc>
+    <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
@@ -56,9 +81,13 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://reegangladis.dev/certificates</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://reegangladis.dev/contact</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
 </urlset>
-

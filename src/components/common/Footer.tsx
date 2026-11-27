@@ -48,14 +48,14 @@ export const Footer: React.FC = () => {
                 </span>
               </div>
               <p className="text-sm text-text-secondary max-w-sm leading-relaxed mb-6">
-                Software Development Engineer & AI/ML Engineer based in Bengaluru. Crafting enterprise full-stack systems, RAG-powered intelligence, and fluid interactive 3D web applications.
+                AI/ML Engineer, Full Stack Developer & Salesforce Administrator in Bengaluru. Crafting RAG AI copilots, FastAPI microservices, React apps, and CRM automation.
               </p>
             </div>
 
             {/* Availability Status Badge */}
             <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-surface-elevated border border-emerald-500/30 text-emerald-400 text-xs font-mono max-w-fit shadow-[0_0_12px_rgba(16,185,129,0.15)]">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
-              <span>Available for SDE & AI/ML Opportunities</span>
+              <span>Available for AI/ML, Full Stack & CRM Roles</span>
             </div>
           </div>
 
@@ -112,6 +112,16 @@ export const Footer: React.FC = () => {
                   Healthcare Diagnosis
                 </Link>
               </li>
+              <li>
+                <Link to="/projects/cybersecurity-threat-detection" className="hover:text-primary transition-colors">
+                  Cyber Threat ML
+                </Link>
+              </li>
+              <li className="pt-1">
+                <Link to="/projects" className="text-primary font-mono text-xs hover:underline">
+                  View All 10 Projects →
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -141,11 +151,20 @@ export const Footer: React.FC = () => {
                 <span>LinkedIn Network</span>
               </a>
               <a
-                href="mailto:reegangladis.p@gmail.com"
+                href="mailto:reegangladis@gmail.com"
                 className="flex items-center gap-2.5 hover:text-primary transition-colors"
               >
                 <Mail className="w-4 h-4 text-text-muted" />
-                <span>reegangladis.p@gmail.com</span>
+                <span>reegangladis@gmail.com</span>
+              </a>
+              <a
+                href="https://wa.me/918073385708"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2.5 hover:text-emerald-400 transition-colors"
+              >
+                <Terminal className="w-4 h-4 text-emerald-400" />
+                <span>WhatsApp (+91 8073385708)</span>
               </a>
 
               <div className="mt-4 pt-4 border-t border-surface-border text-xs font-mono flex flex-col gap-1.5 text-text-muted">

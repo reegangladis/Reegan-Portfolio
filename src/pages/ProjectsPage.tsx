@@ -5,9 +5,11 @@ import { PageHeader } from '../components/common/PageHeader';
 import { Button } from '../components/common/Button';
 import { PROJECTS_DATA } from '../data/projectsData';
 import { ProjectCategory } from '../types';
+import { GitHubRepoSection } from '../components/projects/GitHubRepoSection';
 import {
   ArrowUpRight,
   Github,
+  ExternalLink,
   Search,
   Terminal,
   Filter,
@@ -17,12 +19,13 @@ import clsx from 'clsx';
 
 const CATEGORIES: ProjectCategory[] = [
   'All Projects',
-  'Full Stack Development',
   'Artificial Intelligence',
   'Machine Learning',
-  'Data Science',
-  'Python Development',
+  'Full Stack Development',
   'Enterprise Applications',
+  'Data Science',
+  'Data Analytics',
+  'Python Development',
 ];
 
 export const ProjectsPage: React.FC = () => {
@@ -51,16 +54,16 @@ export const ProjectsPage: React.FC = () => {
   return (
     <>
       <SEO
-        title="Verified Projects & System Architectures"
-        description="Comprehensive case studies for 5 verified enterprise platforms, AI microservices, desktop assistants, and deep learning systems engineered by Reegan Gladis P."
+        title="All GitHub Projects & System Architectures (10 Repositories)"
+        description="Complete catalog of all 10 verified engineering projects from Reegan Gladis P on GitHub covering AI/ML, FastAPI microservices, deep learning, data analytics, and full-stack development."
       />
 
       <SectionWrapper spacing="lg" withGlow withGrid className="pt-28 md:pt-36">
         <PageHeader
-          tag="// 02 ENGINEERING SHOWCASE"
-          title="Verified Projects"
-          titleHighlight="& System Architecture"
-          subtitle="Explore production-grade software platforms, decoupled microservices, and AI models engineered with strict typing, clean design patterns, and factual implementations."
+          tag="// 02 COMPLETE GITHUB DIRECTORY"
+          title="All GitHub Projects"
+          titleHighlight="& Case Studies (10)"
+          subtitle="Every project from github.com/reegangladis spanning RAG AI platforms, enterprise microservices, machine learning models, and analytics dashboards."
         />
 
         {/* Search & Active Counts Toolbar */}
@@ -208,7 +211,7 @@ export const ProjectsPage: React.FC = () => {
                 </div>
 
                 {/* Card Footer Actions */}
-                <div className="pt-5 border-t border-surface-border/60 flex items-center justify-between">
+                <div className="pt-5 border-t border-surface-border/60 flex items-center justify-between gap-2">
                   <Button
                     to={`/projects/${project.slug}`}
                     variant="primary"
@@ -218,23 +221,40 @@ export const ProjectsPage: React.FC = () => {
                     View Case Study
                   </Button>
 
-                  {project.githubUrl && (
-                    <a
-                      href={project.githubUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="p-2 rounded-lg bg-surface-elevated border border-surface-border hover:text-primary hover:border-primary/40 transition-colors flex items-center gap-1.5 text-xs font-mono text-text-muted"
-                      aria-label={`View ${project.title} repository`}
-                    >
-                      <Github className="w-4 h-4" />
-                      <span className="hidden sm:inline">Repository</span>
-                    </a>
-                  )}
+                  <div className="flex items-center gap-2">
+                    {project.liveUrl && (
+                      <a
+                        href={project.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="px-2.5 py-2 rounded-lg bg-secondary/10 border border-secondary/30 hover:bg-secondary/20 text-secondary transition-colors flex items-center gap-1 text-xs font-mono font-semibold"
+                        aria-label={`Live demo for ${project.title}`}
+                      >
+                        <span>Live Demo</span>
+                        <ExternalLink className="w-3.5 h-3.5" />
+                      </a>
+                    )}
+                    {project.githubUrl && (
+                      <a
+                        href={project.githubUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="p-2 rounded-lg bg-surface-elevated border border-surface-border hover:text-primary hover:border-primary/40 transition-colors flex items-center gap-1.5 text-xs font-mono text-text-muted"
+                        aria-label={`View ${project.title} repository`}
+                      >
+                        <Github className="w-4 h-4" />
+                        <span className="hidden sm:inline">Repo</span>
+                      </a>
+                    )}
+                  </div>
                 </div>
               </div>
             ))}
           </div>
         )}
+
+        {/* Live GitHub Repository Ecosystem */}
+        <GitHubRepoSection />
       </SectionWrapper>
     </>
   );

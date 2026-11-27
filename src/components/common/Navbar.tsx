@@ -69,7 +69,7 @@ export const Navbar: React.FC = () => {
               </span>
               <span className="font-mono text-[10px] text-text-muted flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                SDE / AI/ML
+                AI/ML • Full Stack • CRM
               </span>
             </div>
           </NavLink>
