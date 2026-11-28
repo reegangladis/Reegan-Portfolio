@@ -8,9 +8,9 @@ interface SEOProps {
   canonicalUrl?: string;
 }
 
-const DEFAULT_TITLE = 'Reegan Gladis P — Software Development & AI/ML Engineer';
+const DEFAULT_TITLE = 'Reegan Gladis P — AI/ML Engineer, Full Stack Developer & Salesforce Administrator';
 const DEFAULT_DESCRIPTION = 
-  'Personal portfolio of Reegan Gladis P — Software Development Engineer, Full Stack Developer and AI/ML Engineer in Bengaluru, India. Building scalable enterprise systems, AI microservices, and interactive 3D web applications.';
+  'Portfolio of Reegan Gladis P — AI/ML Engineer, Full Stack Developer & Salesforce Administrator in Bengaluru, India. Building RAG AI systems, FastAPI microservices, React apps, and CRM workflows.';
 
 export const SEO: React.FC<SEOProps> = ({
   title,

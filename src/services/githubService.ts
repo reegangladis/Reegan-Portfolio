@@ -12,7 +12,7 @@ export const STATIC_GITHUB_REPOSITORIES: GitHubRepository[] = [
     fullName: 'reegangladis/Reegan-Portfolio',
     description: 'Production 3D developer portfolio built with React 18, TypeScript, Three.js, R3F, and Tailwind CSS.',
     htmlUrl: 'https://github.com/reegangladis/Reegan-Portfolio',
-    homepage: 'https://reegangladis.dev',
+    homepage: 'https://reegan-portfolio-seven.vercel.app',
     language: 'TypeScript',
     topics: ['portfolio', 'threejs', 'react', 'vite', 'tailwind'],
     stars: 0,
