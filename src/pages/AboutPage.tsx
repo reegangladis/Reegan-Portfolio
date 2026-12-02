@@ -54,7 +54,7 @@ export const AboutPage: React.FC = () => {
         {/* Narrative & Profile Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           {/* Main Narrative Column */}
-          <div className="lg:col-span-8 space-y-6 text-text-secondary leading-relaxed text-sm sm:text-base about-reveal">
+          <div className="lg:col-span-8 space-y-6 text-text-secondary leading-relaxed text-sm sm:text-base about-reveal order-2 lg:order-1">
             <div className="p-6 sm:p-8 rounded-2xl bg-surface border border-surface-border hud-bracket">
               <h2 className="text-xl font-heading font-bold text-text-primary mb-4 flex items-center gap-2">
                 <Terminal className="w-4 h-4 text-primary" />
@@ -134,8 +134,40 @@ export const AboutPage: React.FC = () => {
             </div>
           </div>
 
-          {/* Sidebar Info Card */}
-          <div className="lg:col-span-4 space-y-6 about-reveal">
+          {/* Sidebar Portrait & Info Column */}
+          <div className="lg:col-span-4 space-y-6 about-reveal order-1 lg:order-2">
+            {/* Futuristic Portrait Card */}
+            <div className="relative rounded-2xl bg-surface border border-surface-border hud-bracket overflow-hidden shadow-subtle-card group">
+              <div className="relative pt-6 px-6 flex items-end justify-center bg-gradient-to-b from-[#0A0E17] to-[#0D111A] bg-grid-pattern">
+                {/* Ambient Cyan & Violet Radial Backlight */}
+                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-60 h-60 rounded-full bg-gradient-radial from-primary/25 via-secondary/15 to-transparent blur-2xl pointer-events-none group-hover:scale-110 transition-transform duration-500" />
+
+                <img
+                  src="/images/profile.png"
+                  alt="Reegan Gladis P — AI/ML Engineer & Full Stack Developer"
+                  className="relative z-10 w-full max-w-[290px] h-auto object-contain drop-shadow-[0_12px_30px_rgba(0,240,255,0.18)] group-hover:scale-[1.02] transition-transform duration-500"
+                />
+
+                {/* Smooth Bottom Vignette Blending */}
+                <div className="absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-surface via-surface/70 to-transparent z-20 pointer-events-none" />
+              </div>
+
+              <div className="relative z-30 px-6 pb-5 pt-2 bg-surface flex items-center justify-between gap-2 border-t border-surface-border/60">
+                <div>
+                  <div className="font-heading font-bold text-sm text-text-primary">
+                    Reegan Gladis P
+                  </div>
+                  <div className="font-mono text-[10px] text-primary uppercase tracking-wider">
+                    AI/ML • Full Stack • CRM
+                  </div>
+                </div>
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 font-mono text-[10px] text-emerald-400 shrink-0">
+                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping" />
+                  Verified
+                </span>
+              </div>
+            </div>
+
             <div className="p-6 rounded-2xl bg-surface border border-surface-border hud-bracket shadow-subtle-card">
               <h3 className="font-heading font-bold text-base text-text-primary mb-4 flex items-center gap-2">
                 <Shield className="w-4 h-4 text-primary" />
